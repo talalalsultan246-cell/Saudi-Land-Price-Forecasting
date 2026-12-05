@@ -6,9 +6,9 @@
 
 File > Open > Data: افتح نسخة SAV المصححة، وتحقق من 44 سجلًا، والمؤشرات Residential وCommercial وAgricultural. عرّف التواريخ عبر Data > Define Dates: البداية 2014Q1 والدورية 4. التصنيف Train = 36 وHold-out = 8، بما في ذلك 2024Q2.
 
-![Original SPSS evidence 1](../assets/spss/01-data-editor.jpg)
+![Original SPSS evidence 1](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/01-data-editor.jpg)
 
-![Original SPSS evidence 2](../assets/spss/02-define-dates.jpg)
+![Original SPSS evidence 2](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/02-define-dates.jpg)
 
 ## 2. التحليل الاستكشافي والانحدار
 
@@ -18,9 +18,9 @@ File > Open > Data: افتح نسخة SAV المصححة، وتحقق من 44 س
 
 Analyze > Forecasting > Create Traditional Models؛ انقل المؤشرات الثلاثة إلى Dependent Variables. استخدم Expert Modeler للنماذج التلقائية، أو Method = Exponential Smoothing، ثم Criteria > Winters Additive، دورية 4، Transformation = None.
 
-![Original SPSS evidence 3](../assets/spss/03-time-series-modeler.jpg)
+![Original SPSS evidence 3](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/03-time-series-modeler.jpg)
 
-![Original SPSS evidence 4](../assets/spss/04-winters-additive-criteria.jpg)
+![Original SPSS evidence 4](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/04-winters-additive-criteria.jpg)
 
 استخدم Paste لمراجعة أوامر التنفيذ. اضبط DATE قبل USE/PREDICT، ثم احفظ Predicted وLCL/UCL والبواقي. مثال مبني على الدليل:
 ```spss
@@ -39,43 +39,43 @@ TSMODEL
 ```
 المثال أعيد كتابته من الدليل ولم يُعد تشغيله في هذه الجلسة.
 
-![Original SPSS evidence 5](../assets/spss/05-native-syntax.jpg)
+![Original SPSS evidence 5](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/05-native-syntax.jpg)
 
 اقرأ Model Statistics ومعاملات النموذج وLjung–Box، ثم جدول Forecast وتأكد من ثمانية أرباع. حدود التنبؤ هنا تخص النموذج الأصلي ولا تنقل إلى نموذج آخر.
 
-![Original SPSS evidence 6](../assets/spss/06-additive-model-statistics.jpg)
+![Original SPSS evidence 6](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/06-additive-model-statistics.jpg)
 
-![Original SPSS evidence 7](../assets/spss/07-additive-forecast-table.jpg)
+![Original SPSS evidence 7](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/07-additive-forecast-table.jpg)
 
-![Original SPSS evidence 8](../assets/spss/08-native-forecast-chart.jpg)
+![Original SPSS evidence 8](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/08-native-forecast-chart.jpg)
 
 ## 4. Holt-Winters Multiplicative
 
 كرر الإعدادات مع PREFIX='HWM' وTYPE=WINTERSMULTIPLICATIVE. افحص Model Description، Model Statistics ومعاملات Alpha/Gamma/Delta والبواقي والتوقعات. غياب معنوية Delta وحده ليس اختبارًا رسميًا للموسمية.
 
-![Original SPSS evidence 9](../assets/spss/09-multiplicative-model.jpg)
+![Original SPSS evidence 9](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/09-multiplicative-model.jpg)
 
-![Original SPSS evidence 10](../assets/spss/10-multiplicative-parameters.jpg)
+![Original SPSS evidence 10](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/10-multiplicative-parameters.jpg)
 
-![Original SPSS evidence 11](../assets/spss/11-multiplicative-forecast.jpg)
+![Original SPSS evidence 11](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/11-multiplicative-forecast.jpg)
 
 ## 5. Classical Seasonal Decomposition
 
 Analyze > Forecasting > Seasonal Decomposition؛ حدد القطاعات الثلاثة واختر Additive أو Multiplicative، دورية 4 ومتوسط متحرك ممركز. في Syntax استخدم USE 1 THRU 36 وTSET NEWVAR=ALL وSEASON VARIABLES=Residential Commercial Agricultural /MODEL=ADDITIVE أو MULTIPLICATIVE /MA=CENTERED /PERIOD=4.
 
-![Original SPSS evidence 12](../assets/spss/12-decomposition-dialog.jpg)
+![Original SPSS evidence 12](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/12-decomposition-dialog.jpg)
 
-![Original SPSS evidence 13](../assets/spss/13-additive-decomposition.jpg)
+![Original SPSS evidence 13](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/13-additive-decomposition.jpg)
 
-![Original SPSS evidence 14](../assets/spss/14-multiplicative-decomposition.jpg)
+![Original SPSS evidence 14](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/14-multiplicative-decomposition.jpg)
 
 العوامل الجمعية بنقاط المؤشر، والضربية حول 100% في SPSS. افحص Original Series وSeasonal Factor وSeasonally Adjusted Series وTrend-Cycle وIrregular Component. التفكيك تشخيص وصفي، وليس نموذجًا تنبؤيًا مصنفًا دون قاعدة استقراء محددة.
 
 ## 6. التحقق من المخرجات
 
-![Original SPSS evidence 15](../assets/spss/15-model-comparison.jpg)
+![Original SPSS evidence 15](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/15-model-comparison.jpg)
 
-![Original SPSS evidence 16](../assets/spss/16-decomposition-output.jpg)
+![Original SPSS evidence 16](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/16-decomposition-output.jpg)
 
 | القطاع | Additive RMSE | Multiplicative RMSE |
 |---|---:|---:|

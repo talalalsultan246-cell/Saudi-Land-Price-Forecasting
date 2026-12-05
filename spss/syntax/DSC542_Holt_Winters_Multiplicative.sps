@@ -1,4 +1,4 @@
-* Encoding: UTF-8.
+﻿* Encoding: UTF-8.
 
 * DSC 542 - Holt-Winters Multiplicative.
 * Saudi Land Price Indices.
@@ -30,3 +30,4 @@ TSMODEL
  /MODEL DEPENDENT=Residential Commercial Agricultural
    PREFIX='HWM'
  /EXSMOOTH TYPE=WINTERSMULTIPLICATIVE TRANSFORM=NONE.
+

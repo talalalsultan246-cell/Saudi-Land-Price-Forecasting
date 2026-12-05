@@ -1,4 +1,4 @@
-* Encoding: UTF-8.
+﻿* Encoding: UTF-8.
 
 * DSC 542 - Classical Multiplicative Decomposition.
 * Saudi Land Price Indices.
@@ -18,3 +18,4 @@ SEASON VARIABLES=Residential Commercial Agricultural
  /MODEL=MULTIPLICATIVE
  /MA=CENTERED
  /PERIOD=4.
+

@@ -1,4 +1,4 @@
-* Encoding: UTF-8.
+﻿* Encoding: UTF-8.
 
 * DSC 542 - Classical Additive Decomposition.
 * Saudi Land Price Indices.
@@ -17,3 +17,4 @@ SEASON VARIABLES=Residential Commercial Agricultural
  /MODEL=ADDITIVE
  /MA=CENTERED
  /PERIOD=4.
+

@@ -8,7 +8,7 @@
 
 This applied forecasting project compares quarterly Saudi land-use indices for residential, commercial and agricultural land. From an initial five-method comparison, the analysis expanded to 30 specification entries per sector, plus separately documented native SPSS Holt-Winters fits and decomposition evidence. The central design principle is to rank genuine fixed-origin forecast error rather than in-sample model fit.
 
-![Historical indices](assets/historical-indices.svg)
+![Historical indices](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/historical-indices.svg)
 
 44 observations per series (2014Q1–2024Q4); 36 training quarters through 2022Q4 and eight fixed-origin holdout quarters through 2024Q4. Source: archived KAPSARC/GASTAT 2014-base series. Indices are not prices in SAR.
 
@@ -27,19 +27,19 @@ The staged comparison progressed from 5 to 7, 17, 23 and 30 specifications, expa
 | Native Holt-Winters Multiplicative | 5.0787 | 2.4640 | 1.7547 |
 | Expanded comparison leader | **2.541828** | **1.744493** | **1.218033** |
 
-![Selected model versus benchmark](assets/selected-vs-naive.svg)
+![Selected model versus benchmark](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/selected-vs-naive.svg)
 
 Selected RMSE: residential Lag Seasonal Trend 2.541828, commercial Lag Seasonal Trend 1.744493, agricultural Log Time 1.218033. The agricultural lead over Seasonal Naive is negligible (0.0306%). The holdout was reused during model selection; rankings are retrospective, not an untouched validation.
 
 ## Native SPSS evidence
 
-![Original SPSS evidence 3](assets/spss/03-time-series-modeler.jpg)
+![Original SPSS evidence 3](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/03-time-series-modeler.jpg)
 
-![Original SPSS evidence 6](assets/spss/06-additive-model-statistics.jpg)
+![Original SPSS evidence 6](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/06-additive-model-statistics.jpg)
 
-![Original SPSS evidence 8](assets/spss/08-native-forecast-chart.jpg)
+![Original SPSS evidence 8](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/08-native-forecast-chart.jpg)
 
-![Original SPSS evidence 15](assets/spss/15-model-comparison.jpg)
+![Original SPSS evidence 15](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/15-model-comparison.jpg)
 
 The [Arabic detailed case study](README.md) includes all 16 original screenshot extracts from the illustrated SPSS guide, and the [workflow guide](docs/SPSS-guide.md) explains training window, models, diagnostics, saving and troubleshooting.
 

@@ -45,6 +45,8 @@ The [Arabic detailed case study](README.md) includes all 16 original screenshot 
 
 ## Project evidence and limitations
 
+[Original artifact index (16 files)](docs/artifact-index.md) · [Reproduction guide](docs/run-guide.md) · [Python dependencies](requirements.txt) · [SPSS datasets](spss/data/) · [SPSS outputs](spss/output/) · [Excel workbooks](data/excel/).
+
 [Quarterly data](python/quarterly_data.csv) · [Python subset replication](python/reproduce_advanced_models.py) · [Independent selected-model verification](python/verify_selected_models.py) · [Native syntax](spss/syntax/) · [Archived supplementary comparisons](python/model_comparison.csv).
 
 The projections for 2025–2026 originate at 2024Q4, are conditional index-point paths, and are not current forecasts or calibrated intervals. Some selected-model residual dependence remains. This portfolio presentation credits Talal as its author and preserves the original collaborative authorship in the source documents; documents containing university identifiers are not republished.

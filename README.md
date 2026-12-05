@@ -128,6 +128,9 @@ RMSE على ثمانية أرباع من نقطة الأصل نفسها (الأ�
 
 ## 08 | الملفات والأدلة
 
+- [فهرس الملفات الأصلية الستة عشر](docs/artifact-index.md) · [دليل التشغيل وإعادة الإنتاج](docs/run-guide.md) · [متطلبات Python](requirements.txt).
+- [بيانات SPSS (SAV)](spss/data/) · [مخرجات SPSS (SPV)](spss/output/) · [ملفات Excel الأصلية](data/excel/).
+
 - [بيانات المؤشرات](python/quarterly_data.csv) · [كود المقارنة](python/reproduce_advanced_models.py) · [التحقق من النماذج المختارة](python/verify_selected_models.py).
 - [جداول المقارنة المساندة](python/model_comparison.csv) · [تنبؤات الاختبار](python/forecast_values_test.csv) · [أوامر SPSS](spss/syntax/).
 - [دليل SPSS المصور على GitHub](docs/SPSS-guide.md).

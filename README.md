@@ -10,7 +10,7 @@
 
 **44 ربعًا لكل قطاع · 132 قيمة مستهدفة · 36 تدريبًا · 8 اختبارًا · 90 مواصفة مقارنة عبر القطاعات الثلاثة، بالإضافة إلى تشغيلات Holt-Winters الأصلية.**
 
-![السلاسل التاريخية من البيانات الأصلية](assets/historical-indices.svg)
+![السلاسل التاريخية من البيانات الأصلية](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/historical-indices.svg)
 
 ## 02 | مصادر البيانات وتصميم التقييم
 
@@ -43,47 +43,47 @@
 
 ### تجهيز البيانات والتواريخ الربع سنوية
 
-![Original SPSS evidence 1](assets/spss/01-data-editor.jpg)
+![Original SPSS evidence 1](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/01-data-editor.jpg)
 
-![Original SPSS evidence 2](assets/spss/02-define-dates.jpg)
+![Original SPSS evidence 2](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/02-define-dates.jpg)
 
 ### إنشاء النماذج وضبط الموسمية
 
 من Analyze > Forecasting > Create Traditional Models، اختيار Exponential Smoothing ثم Winters Additive بدورية 4، وحصر التقدير في 36 مشاهدة.
 
-![Original SPSS evidence 3](assets/spss/03-time-series-modeler.jpg)
+![Original SPSS evidence 3](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/03-time-series-modeler.jpg)
 
-![Original SPSS evidence 4](assets/spss/04-winters-additive-criteria.jpg)
+![Original SPSS evidence 4](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/04-winters-additive-criteria.jpg)
 
 ### مراجعة Syntax ونتائج Holt-Winters
 
-![Original SPSS evidence 5](assets/spss/05-native-syntax.jpg)
+![Original SPSS evidence 5](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/05-native-syntax.jpg)
 
-![Original SPSS evidence 6](assets/spss/06-additive-model-statistics.jpg)
+![Original SPSS evidence 6](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/06-additive-model-statistics.jpg)
 
-![Original SPSS evidence 7](assets/spss/07-additive-forecast-table.jpg)
+![Original SPSS evidence 7](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/07-additive-forecast-table.jpg)
 
 ### الرسم التنبؤي الأصلي
 
-![Original SPSS evidence 8](assets/spss/08-native-forecast-chart.jpg)
+![Original SPSS evidence 8](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/08-native-forecast-chart.jpg)
 
 ### النموذج الضربي والتفكيك الموسمي
 
-![Original SPSS evidence 9](assets/spss/09-multiplicative-model.jpg)
+![Original SPSS evidence 9](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/09-multiplicative-model.jpg)
 
-![Original SPSS evidence 10](assets/spss/10-multiplicative-parameters.jpg)
+![Original SPSS evidence 10](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/10-multiplicative-parameters.jpg)
 
-![Original SPSS evidence 11](assets/spss/11-multiplicative-forecast.jpg)
+![Original SPSS evidence 11](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/11-multiplicative-forecast.jpg)
 
-![Original SPSS evidence 12](assets/spss/12-decomposition-dialog.jpg)
+![Original SPSS evidence 12](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/12-decomposition-dialog.jpg)
 
-![Original SPSS evidence 13](assets/spss/13-additive-decomposition.jpg)
+![Original SPSS evidence 13](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/13-additive-decomposition.jpg)
 
-![Original SPSS evidence 14](assets/spss/14-multiplicative-decomposition.jpg)
+![Original SPSS evidence 14](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/14-multiplicative-decomposition.jpg)
 
-![Original SPSS evidence 15](assets/spss/15-model-comparison.jpg)
+![Original SPSS evidence 15](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/15-model-comparison.jpg)
 
-![Original SPSS evidence 16](assets/spss/16-decomposition-output.jpg)
+![Original SPSS evidence 16](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/spss/16-decomposition-output.jpg)
 
 [الدليل التفصيلي لجميع الخطوات، وضبط الإعدادات، وحفظ المخرجات ومعالجة المشكلات](docs/SPSS-guide.md)
 
@@ -112,7 +112,7 @@ RMSE على ثمانية أرباع من نقطة الأصل نفسها (الأ�
 | تجاري | Lag Seasonal Trend | 1.744493 | 0.990880 | 1.1542% |
 | زراعي | Log Time | 1.218033 | 1.080167 | 1.1066% |
 
-![مقارنة الخطأ مع النموذج المرجعي](assets/selected-vs-naive.svg)
+![مقارنة الخطأ مع النموذج المرجعي](https://raw.githubusercontent.com/talalalsultan246-cell/Saudi-Land-Price-Forecasting/main/assets/selected-vs-naive.svg)
 
 انخفض RMSE مقابل Naive بنحو 34.2% للسكني، و8.7% للتجاري، و5.1% للزراعي. أما الفرق بين Log Time وSeasonal Naive للزراعي فهو نحو 0.0306% فقط؛ لا يثبت تفوقًا عمليًا. وفي التحليل التكميلي للمؤشر العام، تصدر Naive (RMSE = 1.956825).
 
